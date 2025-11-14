@@ -1,0 +1,6 @@
+EmployeeID,Age,BusinessTravel,Department,DistanceFromHome,Education,EducationField,Gender,JobRole,MonthlyIncome,OverTime,Attrition
+1001,28,Travel_Rarely,Sales,10,3,Marketing,Male,Sales Executive,5000,Yes,No
+1002,35,Travel_Frequently,Research & Development,2,4,Life Sciences,Female,Research Scientist,6500,No,Yes
+1003,45,Travel_Rarely,Sales,20,2,Other,Male,Sales Executive,4200,Yes,No
+1004,30,Non-Travel,Human Resources,5,3,Human Resources,Female,HR Manager,7200,No,No
+1005,25,Travel_Rarely,Research & Development,1,2,Life Sciences,Female,Laboratory Technician,2800,Yes,Yes

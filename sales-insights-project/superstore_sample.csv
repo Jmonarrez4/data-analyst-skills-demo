@@ -1,0 +1,7 @@
+OrderID,OrderDate,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+CA-2018-1001,2018-01-06,West,Furniture,Bookcases,261.96,2,0.0,41.9136
+CA-2018-1002,2018-01-07,West,Office Supplies,Binders,14.62,2,0.2,6.8714
+CA-2018-1003,2018-02-03,East,Technology,Phones,957.5775,5,0.0,-383.031
+CA-2018-1004,2018-02-09,Central,Furniture,Chairs,22.368,2,0.2,2.5164
+CA-2018-1005,2018-03-15,South,Office Supplies,Paper,11.52,3,0.0,6.912
+CA-2018-1006,2018-04-01,West,Technology,Accessories,41.9136,3,0.0,-21.0
